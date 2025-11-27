@@ -26,9 +26,7 @@ const client = new MongoClient(uri, {
 async function run() {
   try {
     // Connect to MongoDB
-    await client.connect();
-    console.log("✅ MongoDB Connected Successfully!");
-
+  
     const db = client.db(process.env.DB_NAME);
     const productCollection = db.collection("products");
     const orderCollection = db.collection("orders");
